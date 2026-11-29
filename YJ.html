@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YJ's Verse Finder</title>
+    <link rel="stylesheet" href="YJ.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="cross">✝</div>
+
+        <h1>YJ's Verse Finder</h1>
+
+        <p class="subtitle">
+            Hi Dear, how are you feeling today?
+            Choose your emotion and let God's Word
+            bring you comfort, joy, and encouragement.
+        </p>
+
+        <!-- Emotion choices -->
+        <div class="choices">
+
+            <button class="emotion-btn"
+                    data-emotion="angry">
+                😠 Angry
+            </button>
+
+            <button class="emotion-btn"
+                    data-emotion="happy">
+                😊 Happy
+            </button>
+
+            <button class="emotion-btn"
+                    data-emotion="sad">
+                😢 Sad
+            </button>
+
+            <button class="emotion-btn"
+                    data-emotion="thankful">
+                🙏 Thankful
+            </button>
+
+        </div>
+
+        <!-- Verse display -->
+        <div class="verse-box">
+
+            <h2 id="emotionTitle">
+                Your Daily Bible Verse
+            </h2>
+
+            <p id="verseText">
+                Choose an emotion above to discover
+                a Bible verse for your heart.
+            </p>
+
+            <span id="verseReference"></span>
+
+        </div>
+
+        <!-- Action buttons -->
+        <div class="actions">
+
+            <button class="action-btn"
+                    id="anotherBtn"
+                    hidden>
+                Another Verse
+            </button>
+
+            <button class="action-btn"
+                    id="copyBtn"
+                    hidden>
+                Copy Verse
+            </button>
+
+        </div>
+
+        <p id="message" aria-live="polite"></p>
+
+        <footer>
+            Find comfort and inspiration in God's Word.
+        </footer>
+
+    </div>
+
+    <script src="YJ.js"></script>
+
+</body>
+</html>
